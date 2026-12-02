@@ -70,3 +70,11 @@ Details and usage (in German): [reduce_patients_by_age/README.md](reduce_patient
 ## birthday2age - Replace the birth date by the age
 
 Replaces `Patient.birthDate` in the patient CSV by the age.
+
+---
+
+## fhir-search_multi-lab-values - Find patients with repeated lab values per encounter
+
+Searches a FHIR server for patients with an Encounter that has at least two Observations of a given code, a configurable time span apart. Read-only.
+
+Details and usage: [fhir-search_multi-lab-values/README.md](fhir-search_multi-lab-values/README.md)
