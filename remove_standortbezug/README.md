@@ -2,6 +2,7 @@
 Enthält zwei Skripte, die in einem Ordner mit CSV-Dateien aus allen CSV-Dateien die Einträge entfernen (oder ersetzen), die einen bestimmten String enthalten.
 Das zweite Skript loggt dabei, aus welchen Spalten etwas entfernt wurde.
 Die Dateien werden "in place" geändert, vor der Nutzung empfiehlt es sich also gegebenenfalls, eine Sicherungskopie anzulegen.
+Es wird erwartet, dass die CSV-Dateien ein Komma als Trennsymbol enthalten.
 
 Skripte geschrieben von ChatGPT. Diese README von Abel Stolz (UKL).
 
